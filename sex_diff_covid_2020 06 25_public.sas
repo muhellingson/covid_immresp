@@ -41,7 +41,7 @@ data covid2;
 	if CCL5orRANTES = "NA" then CCL5orRANTES = ""; 
 	if MCSF = "NA" then MCSF = ""; 
 	if CCL4orMIP1b = "NA" then CCL4orMIP1b = ""; 
-	if TRAIL = "NA" then CCL4orMIP1b = ""; 
+	if TRAIL = "NA" then TRAIL = ""; 
 	if GCSF = "NA" then GCSF = ""; 
 	if scd40l = "NA" then scd40l = ""; 
 	if IL15 = "NA" then IL15 = ""; 
